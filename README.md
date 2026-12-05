@@ -1,8 +1,8 @@
-# fee-settlements
+# stay-fee-settlements
 
 [한국어](docs/readme-ko.md) | English
 
-fee-settlements fills in maintenance fee settlement sheets and exports them as PNG or PDF.
+stay-fee-settlements fills in maintenance fee settlement sheets and exports them as PNG or PDF.
 
 ## Key Features
 
@@ -13,8 +13,8 @@ fee-settlements fills in maintenance fee settlement sheets and exports them as P
 ## Getting Started
 
 ```bash
-git clone https://github.com/HiTomorrow-kr/fee-settlements.git
-cd fee-settlements
+git clone https://github.com/HiTomorrow-kr/stay-fee-settlements.git
+cd stay-fee-settlements
 pip install -e .
 ```
 

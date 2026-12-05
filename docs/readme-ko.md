@@ -1,8 +1,8 @@
-# fee-settlements
+# stay-fee-settlements
 
 한국어 | [English](../README.md)
 
-fee-settlements는 관리비 정산서를 작성하고 PNG나 PDF로 내보낸다.
+stay-fee-settlements는 관리비 정산서를 작성하고 PNG나 PDF로 내보낸다.
 
 ## 주요 기능
 
@@ -13,8 +13,8 @@ fee-settlements는 관리비 정산서를 작성하고 PNG나 PDF로 내보낸�
 ## 시작하기
 
 ```bash
-git clone https://github.com/HiTomorrow-kr/fee-settlements.git
-cd fee-settlements
+git clone https://github.com/HiTomorrow-kr/stay-fee-settlements.git
+cd stay-fee-settlements
 pip install -e .
 ```
 
