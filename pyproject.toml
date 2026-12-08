@@ -12,6 +12,9 @@ dependencies = [
     "selenium>=4.18.1",
 ]
 
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
 [project.scripts]
 fee-settlements = "fee_settlements.cli:main"
 
